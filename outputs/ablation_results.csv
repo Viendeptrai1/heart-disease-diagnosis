@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1,AUC
+Stacking (Full),0.8804,0.9,0.8824,0.8911,0.9291
+Stacking (bo lr),0.8696,0.89,0.8725,0.8812,0.928
+Stacking (bo rf),0.8587,0.88,0.8627,0.8713,0.9191
+Stacking (bo xgb),0.8859,0.901,0.8922,0.8966,0.9293
+Stacking (bo lgb),0.8804,0.9,0.8824,0.8911,0.9286
